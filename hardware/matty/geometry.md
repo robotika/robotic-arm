@@ -20,14 +20,14 @@ Park on a level floor with the chassis straight and drive disabled. Use millimet
 1. Lay a tape measure forward from zero. Place a high-contrast marker at a fixed distance as a driving landmark. Save a frame with the original holder.
 2. Read the closest visible floor mark. Move a 50 mm ball towards the bumper until its contact point disappears. Record the last distance where the whole ball was visible, measured to the point directly below its centre.
 3. Add a cardboard pointer at the proposed tool position. Check whether both the tip and ball are visible. If recording depth, check for valid readings on the ball separately from colour visibility.
-4. Repeat with the camera tilted down. The increments below are trial settings. Measure actual pitch from horizontal, positive down. Recheck h and s if the lens moves. Save a frame or OSGAR log for each row.
+4. Repeat with the camera tilted down. Count steps on the [indexed holder](camera-holder/README.md) from the original driving position, which may already be tilted. Measure actual pitch from horizontal, positive down. Recheck h and s if the lens moves. Save a frame or OSGAR log for each row.
 5. Return to the original setting and compare the floor mark to check that the holder returns to the same angle.
 
 | Setting | Pitch (°) | Nearest floor (mm) | Nearest full ball (mm) | Tip and ball visible? | Landmark visible? | Frame or log |
 |---|---|---|---|---|---|---|
 | Original | | | | | | |
-| 10° farther down | | | | | | |
-| 20° farther down | | | | | | |
+| 1 step down (7.5°) | | | | | | |
+| 2 steps down (15°) | | | | | | |
 | Original restored | | | | | | |
 
 ## Is the limit the camera or the bumper?

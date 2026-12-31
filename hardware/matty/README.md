@@ -4,10 +4,12 @@ Matty is a small four-wheel-drive robot with a passive joint between the front a
 
 Start with one robot. Record its ID so we can repeat the test on another Matty. See the [Matty build diary and photos](https://robotika.cz/robots/matty-twins/) and the [front bumper photo](https://robotika.cz/robots/matty-twins/transparent-bumper.jpg).
 
-## First prototype — adjustable camera holder
+## First experiment — manual camera pitch
+
+Use [Martin Locker’s indexed OAK camera holder](camera-holder/README.md) to test the existing adjustment range.
 
 1. Photograph the original holder from the side with a ruler in frame. Mark the original driving angle so it can be restored.
-2. Try a removable wedge or a manually locked pivot across the robot. Put the pivot close to the lens centre to limit changes in camera position. Leave room for the USB connector and cable throughout the tilt range.
+2. Move the holder one index at a time (7.5° per step). Check USB connector and cable clearance at each position.
 3. Run the [floor visibility test](geometry.md) at the original angle and two downward settings. Keep the bumper free to move. Check the camera view with a cardboard tool in place.
 4. Choose the smallest tilt that shows the tool tip and target together. If it also keeps the driving landmark visible, try one fixed setting. Otherwise mark separate driving and pickup positions. Consider a servo if we need to switch during a run.
 
