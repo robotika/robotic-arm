@@ -35,4 +35,13 @@ The pinhole model uses the last pixel row, vertical focal length and principal p
 
 The marks bracket each predicted floor limit by 50 mm around the nearest 50 mm mark. Check the visible tape first. The top of an apple may remain visible after its contact point disappears. Record full RGB visibility, partial visibility and valid depth separately. The left image boundary alone cannot predict stereo matching or minimum range. With unaligned streams, inspect the apple separately in each image.
 
-Keep drive disabled. The existing `matty-go-cam.json` includes a one-metre driving command. Use a stationary recording setup for this experiment. Save a frame or log timestamp per mark along with robot ID and measured pitch.
+## Record one pitch setting
+
+From the `osgar-apps` root, check that `OSGAR_LOGS_PREFIX` matches the robot and its installed camera (for example, `m04-`). The default configuration drives forward. Override speed and centre steering for the stationary test.
+
+```sh
+uv run --locked python -m osgar.record matty/config/matty-go-cam.json \
+  --duration 60 --params app.max_speed=0 app.steering_deg=0 app.timeout=60
+```
+
+The example allows up to a minute per pitch, including startup and the two-second pause. The default app timeout is only 12 seconds. Leave `app.dist` nonzero so the app stays in its command loop. Allow room for the joint to centre. STOP or either bumper ends the run early. Save the robot ID, measured pitch and log timestamp for each mark.
