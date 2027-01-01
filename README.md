@@ -10,6 +10,8 @@ We're exploring affordable mobile manipulation for outdoor gardening with [OSGAR
 
 ## Where to start
 
+Try the [Matty camera geometry simulation and apple trial sheet](simulations/camera-geometry.md).
+
 1. Learn the [terms and units](docs/terminology.md) and [compare existing designs](docs/existing-arms.md).
 2. Sketch the [motion](docs/kinematics.md) and estimate [joint torque and rover stability](docs/physics.md).
 3. [Model the arm](simulations/README.md) and [compare actuators](docs/actuators.md).

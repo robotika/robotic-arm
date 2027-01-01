@@ -1,0 +1,6 @@
+[project]
+name = "robotic-arm"
+version = "0.1.0"
+description = "Geometry experiments for mobile manipulation"
+requires-python = ">=3.10"
+dependencies = []

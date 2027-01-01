@@ -1,5 +1,7 @@
 # Matty floor visibility test
 
+Use the [camera geometry simulator](../../simulations/camera-geometry.md) with `--setback` to calculate marks relative to this bumper zero.
+
 Park on a level floor with the chassis straight and drive disabled. Use millimetres. Measure forward along the centreline of the front section, with zero at the front face of the unpressed bumper.
 
 ## Record the setup

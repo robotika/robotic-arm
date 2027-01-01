@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1020">
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="sans-serif" font-size="16" fill="#20354b">
+<text x="32" y="35" font-size="23">m04-oak-calibration · estimated floor visibility</text>
+<text x="32" y="65">Lens height 290 mm · distances from tape zero in mm · lower rays only</text>
+<text x="25" y="115.0">0°</text>
+<path d="M120 109.0 V273 h848.2758620689656" fill="none" stroke="#718096"/>
+<path d="M120 109.0 L663.8719613033958 273" stroke="#b44818" stroke-width="3"/>
+<circle cx="663.8719613033958" cy="273" r="5" fill="#b44818"/>
+<text x="830" y="128" fill="#b44818">RGB · 962 mm</text>
+<path d="M120 109.0 L443.0542650179075 273" stroke="#007775" stroke-width="3"/>
+<circle cx="443.0542650179075" cy="273" r="5" fill="#007775"/>
+<text x="830" y="155" fill="#007775">Left · 571 mm</text>
+<circle cx="120" cy="109.0" r="7" fill="#20354b"/>
+<text x="120.0" y="298" text-anchor="middle">0</text>
+<text x="261.37931034482756" y="298" text-anchor="middle">250</text>
+<text x="402.7586206896552" y="298" text-anchor="middle">500</text>
+<text x="544.1379310344828" y="298" text-anchor="middle">750</text>
+<text x="685.5172413793103" y="298" text-anchor="middle">1000</text>
+<text x="826.8965517241379" y="298" text-anchor="middle">1250</text>
+<text x="968.2758620689656" y="298" text-anchor="middle">1500</text>
+<text x="25" y="345.0">7.5°</text>
+<path d="M120 339.0 V503 h848.2758620689656" fill="none" stroke="#718096"/>
+<path d="M120 339.0 L483.553955269807 503" stroke="#b44818" stroke-width="3"/>
+<circle cx="483.553955269807" cy="503" r="5" fill="#b44818"/>
+<text x="830" y="358" fill="#b44818">RGB · 643 mm</text>
+<path d="M120 339.0 L359.3829382689945 503" stroke="#007775" stroke-width="3"/>
+<circle cx="359.3829382689945" cy="503" r="5" fill="#007775"/>
+<text x="830" y="385" fill="#007775">Left · 423 mm</text>
+<circle cx="120" cy="339.0" r="7" fill="#20354b"/>
+<text x="120.0" y="528" text-anchor="middle">0</text>
+<text x="261.37931034482756" y="528" text-anchor="middle">250</text>
+<text x="402.7586206896552" y="528" text-anchor="middle">500</text>
+<text x="544.1379310344828" y="528" text-anchor="middle">750</text>
+<text x="685.5172413793103" y="528" text-anchor="middle">1000</text>
+<text x="826.8965517241379" y="528" text-anchor="middle">1250</text>
+<text x="968.2758620689656" y="528" text-anchor="middle">1500</text>
+<text x="25" y="575.0">15°</text>
+<path d="M120 569.0 V733 h848.2758620689656" fill="none" stroke="#718096"/>
+<path d="M120 569.0 L384.7087017497931 733" stroke="#b44818" stroke-width="3"/>
+<circle cx="384.7087017497931" cy="733" r="5" fill="#b44818"/>
+<text x="830" y="588" fill="#b44818">RGB · 468 mm</text>
+<path d="M120 569.0 L302.6857797254638 733" stroke="#007775" stroke-width="3"/>
+<circle cx="302.6857797254638" cy="733" r="5" fill="#007775"/>
+<text x="830" y="615" fill="#007775">Left · 323 mm</text>
+<circle cx="120" cy="569.0" r="7" fill="#20354b"/>
+<text x="120.0" y="758" text-anchor="middle">0</text>
+<text x="261.37931034482756" y="758" text-anchor="middle">250</text>
+<text x="402.7586206896552" y="758" text-anchor="middle">500</text>
+<text x="544.1379310344828" y="758" text-anchor="middle">750</text>
+<text x="685.5172413793103" y="758" text-anchor="middle">1000</text>
+<text x="826.8965517241379" y="758" text-anchor="middle">1250</text>
+<text x="968.2758620689656" y="758" text-anchor="middle">1500</text>
+<text x="25" y="805.0">22.5°</text>
+<path d="M120 799.0 V963 h848.2758620689656" fill="none" stroke="#718096"/>
+<path d="M120 799.0 L320.5098787610282 963" stroke="#b44818" stroke-width="3"/>
+<circle cx="320.5098787610282" cy="963" r="5" fill="#b44818"/>
+<text x="830" y="818" fill="#b44818">RGB · 355 mm</text>
+<path d="M120 799.0 L260.49133903132315 963" stroke="#007775" stroke-width="3"/>
+<circle cx="260.49133903132315" cy="963" r="5" fill="#007775"/>
+<text x="830" y="845" fill="#007775">Left · 248 mm</text>
+<circle cx="120" cy="799.0" r="7" fill="#20354b"/>
+<text x="120.0" y="988" text-anchor="middle">0</text>
+<text x="261.37931034482756" y="988" text-anchor="middle">250</text>
+<text x="402.7586206896552" y="988" text-anchor="middle">500</text>
+<text x="544.1379310344828" y="988" text-anchor="middle">750</text>
+<text x="685.5172413793103" y="988" text-anchor="middle">1000</text>
+<text x="826.8965517241379" y="988" text-anchor="middle">1250</text>
+<text x="968.2758620689656" y="988" text-anchor="middle">1500</text>
+</g></svg>
